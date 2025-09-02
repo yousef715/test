@@ -418,6 +418,7 @@ header {
 
 .sec3 {
     width: 1500px;
+    max-width: 104.14%;
     /* height: 100vh; */
     background-color: #fff;
     display: flex;
@@ -527,7 +528,7 @@ header {
 
 .sec4 {
     width: 1500px;
-    max-width: 104%;
+    max-width: 104.14%;
     background-color: #f2f2f2;
     display: flex;
     justify-content: center;
@@ -808,6 +809,7 @@ header {
 
 .sec5 {
     width: 1500px;
+    max-width: 104.14%;
     /* height: 100vh; */
     background-color: #fff;
     display: flex;
@@ -963,7 +965,7 @@ header {
 
 .sec6 {
     width: 1500px;
-    max-width: 103%;
+    max-width: 104.14%;
     background-color: #f2f2f2;
     display: flex;
     justify-content: center;
@@ -1513,6 +1515,7 @@ main {
 
 .sec8 {
     width: 1500px;
+    max-width: 104.14%;
     /* height: 100vh; */
     background-color: #fff;
     display: flex;
@@ -1664,7 +1667,7 @@ main {
 
 .sec9 {
     width: 1500px;
-    max-width: 103%;
+    max-width: 104.14%;
     /* height: 92vh; */
     background-color: #f2f2f2;
     display: flex;
@@ -1817,7 +1820,7 @@ main {
 
 footer {
     width: 1500px;
-    max-width: 103%;
+    max-width: 104.14%;
     /* height: 130px; */
     background-color: #333333;
     color: #ffffff;
@@ -1827,7 +1830,7 @@ footer {
 
 .footer2 {
     width: 1500px;
-    max-width: 103%;
+   max-width: 104.14%;
     /* height: 97px; */
     background-color: #333333;
     color: #ffffff;
